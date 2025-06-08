@@ -14,3 +14,4 @@ This theme relies on `vim.o.background` to determine whether the light or dark v
 local hour = os.date("*t").hour
 vim.o.background = (hour >= 7 and hour < 19) and "light" or "dark"
 ```
+If you're feeling adventurous you can also map that to an autocmd so you don't need to restart neovim to see the change.
