@@ -11,3 +11,7 @@ See [here](https://github.com/thesimonho/kanagawa-paper.nvim/issues/22).
 ### What font are you using in the screenshots?
 
 FiraCode Nerd Font, with a small number of ligatures turned on.
+
+### What plugin is that in the screenshots?
+
+You can find my dotfiles [here](https://github.com/thesimonho/dotfiles/tree/master/nvim).
