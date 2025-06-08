@@ -2,7 +2,7 @@
 
 The visual palette is [here](https://github.com/thesimonho/kanagawa-paper.nvim/blob/master/palette_colors.md), and is automatically updated whenever colors are added/changed.
 
-### My color customizations aren't being applied
+### Customizations aren't being applied
 
 Are you using the `cache` option? If so, try forcing a cache rebuild with `:KanagawaPaperCache`
 
