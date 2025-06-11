@@ -8,7 +8,7 @@ Are you using the `cache` option? If so, try forcing a cache rebuild with `:Kana
 
 ### Theme reloading
 
-If you're making tweaks to the theme colors and you want to see the changes without restarting neovim entirely, you can simply unload and reload the package. For example, I have this function bound to a keymap:
+If you're making tweaks to the theme colors and want to see your changes without restarting neovim every time, you can simply unload and reload the package. For example, I have this function bound to a keymap:
 
 ```lua
 function reload()
