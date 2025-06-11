@@ -6,6 +6,22 @@ The visual palette is [here](https://github.com/thesimonho/kanagawa-paper.nvim/b
 
 Are you using the `cache` option? If so, try forcing a cache rebuild with `:KanagawaPaperCache`
 
+### Theme reloading
+
+If you're making tweaks to the theme colors and you want to see the changes without restarting neovim entirely, you can simply unload and reload the package. For example, I have this function bound to a keymap:
+
+```lua
+function reload()
+  for k in pairs(package.loaded) do
+    if k:match("^kanagawa%-paper") then
+      package.loaded[k] = nil
+    end
+  end
+  require("kanagawa-paper").setup(opts)  -- reload with whatever `opts` table you want
+  vim.cmd.colorscheme("kanagawa-paper")
+end
+```
+
 ### Switch theme by time of day
 
 This theme relies on `vim.o.background` to determine whether the light or dark variant should be used. Because of that, you can use something like this to switch themes depending on the current time of day:
