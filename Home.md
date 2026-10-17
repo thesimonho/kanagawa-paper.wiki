@@ -1,6 +1,6 @@
-# 🌊 kanagawa-paper.nvim
+# 🌊 kanagawa-paper
 
-_Remixed light and dark Kanagawa color scheme with muted colors. For Neovim._
+_Remixed light and dark Kanagawa color scheme with muted colors._
 
 ***
 
