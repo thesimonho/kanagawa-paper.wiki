@@ -100,7 +100,7 @@ and use them in your `opts` function. Example:
 }
 ```
 
-### Customizations aren't being applied
+#### Customizations aren't being applied
 
 Are you using the `cache` option? If so, try forcing a cache rebuild with `:KanagawaPaperCache`
 
